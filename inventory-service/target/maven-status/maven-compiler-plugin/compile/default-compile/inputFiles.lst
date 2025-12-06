@@ -1,0 +1,8 @@
+/home/hama/Desktop/TP_Hamza/TP4/kafka-microservices/inventory-service/src/main/java/com/lab/inventory/repository/InventoryRepository.java
+/home/hama/Desktop/TP_Hamza/TP4/kafka-microservices/inventory-service/src/main/java/com/lab/inventory/config/KafkaErrorHandler.java
+/home/hama/Desktop/TP_Hamza/TP4/kafka-microservices/inventory-service/src/main/java/com/lab/inventory/InventoryServiceApplication.java
+/home/hama/Desktop/TP_Hamza/TP4/kafka-microservices/inventory-service/src/main/java/com/lab/inventory/dto/OrderEventDTO.java
+/home/hama/Desktop/TP_Hamza/TP4/kafka-microservices/inventory-service/src/main/java/com/lab/inventory/health/KafkaHealthIndicator.java
+/home/hama/Desktop/TP_Hamza/TP4/kafka-microservices/inventory-service/src/main/java/com/lab/inventory/config/KafkaConsumerConfig.java
+/home/hama/Desktop/TP_Hamza/TP4/kafka-microservices/inventory-service/src/main/java/com/lab/inventory/consumer/OrderConsumer.java
+/home/hama/Desktop/TP_Hamza/TP4/kafka-microservices/inventory-service/src/main/java/com/lab/inventory/model/InventoryItem.java
